@@ -47,15 +47,17 @@ const NovaWitryny: React.FC = () => {
   };
 
   const App: React.FC = () => {
-  return (
-    <Router>
-      <Routes>
-        <Route path="/" element={<NovaWitryny />} />
-        <Route path="/polityka-prywatnosci" element={<PolitykaPrywatnosci />} />
-      </Routes>
-    </Router>
-  );
-};
+    return (
+      <Router>
+        <Routes>
+          <Route path="/" element={<NovaWitryny />} />
+          <Route path="/polityka-prywatnosci" element={<PolitykaPrywatnosci />} />
+          {/* Dodaj fallback route */}
+          <Route path="*" element={<NovaWitryny />} />
+        </Routes>
+      </Router>
+    );
+  };
 
   // Karuzela przeglądarek
   const browsers = [
